@@ -6,44 +6,114 @@
   <img src="assets/profile-header-light.svg" width="100%" alt="Muhammad Khan">
 </picture>
 
-<strong>Computer Science Student | AI Agent &amp; Automation Learner | Aspiring Data Scientist</strong>
+<strong>Computer Science Student | Learning AI Engineering | Aspiring Data Scientist</strong>
 
 </div>
 
-## About Me
+## About
 
-I’m Muhammad Khan, a Computer Science student at Sarhad University. I completed my FSc at Islamia College Peshawar and am learning Agentic AI and Automation through SMIT. I’m building my computer science foundations as I work toward a future in data science.
+I’m Muhammad Khan, a Computer Science student at Sarhad University. I completed my FSc at Islamia College Peshawar and am learning AI Engineering through SMIT. I’m building my computer science foundations with the goal of pursuing an MS in Data Science.
 
 ## Education
 
-- **BS Computer Science** — Sarhad University *(currently studying)*
-- **FSc** — Islamia College Peshawar *(completed)*
+- **Current — BS Computer Science:** Sarhad University
+- **Completed — FSc:** Islamia College Peshawar
+- **Future goal — MS in Data Science**
 
 ## Learning Journey
 
-1. **Foundation:** Completed FSc at Islamia College Peshawar.
-2. **Current studies:** BS Computer Science at Sarhad University.
-3. **Additional learning:** Agentic AI and Automation through SMIT.
-4. **Future academic goal:** MS in Data Science.
+Topics I am studying, not a list of mastered skills.
 
-## Currently Exploring
+<details>
+  <summary>Programming Foundations</summary>
 
-- Understanding Agentic AI
-- Learning about Automation
+- Python Basics I &amp; II
+- Advanced Python I &amp; II
+- Programming Fundamentals
+- CS foundations
 
-## Technologies & Tools
+</details>
 
-Current learning areas:
+<details>
+  <summary>AI &amp; Prompting</summary>
 
-<p>
-  <img src="https://img.shields.io/badge/LEARNING-Agentic%20AI-344054?style=flat-square" alt="Learning: Agentic AI">
-  <img src="https://img.shields.io/badge/LEARNING-Automation-344054?style=flat-square" alt="Learning: Automation">
-</p>
+- Prompt Engineering
+- Context Engineering
 
-## Courses & Achievements
+</details>
 
-I’m currently learning Agentic AI and Automation through SMIT. I’ll add specific course titles or verified achievements when I have them to share.
+<details>
+  <summary>AI Agents</summary>
 
-## Connect With Me
+- OpenAI Agents SDK: Agent, Model, Tools, Sessions, Runner, handoffs, memory, tracing, and multi-agent systems
 
-[GitHub](https://github.com/MKhanEngineer)
+</details>
+
+<details>
+  <summary>Google ADK</summary>
+
+- Agent, Model, Tools, Sessions, Runner, Memory, Callbacks, multi-agent systems, and deployment
+
+</details>
+
+<details>
+  <summary>AI Dev Workflows</summary>
+
+- Claude Code
+- Skills
+- Sub-agents
+- Plugins
+- Spec-Driven Development
+
+</details>
+
+<details>
+  <summary>LangChain Ecosystem</summary>
+
+- LangChain v1
+- LangGraph
+- Middleware
+- Orchestration
+
+</details>
+
+## Learning Goals
+
+<table>
+  <thead>
+    <tr>
+      <th scope="col">Now</th>
+      <th scope="col">Next</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        <ul>
+          <li>Python fundamentals</li>
+          <li>AI agent architecture</li>
+          <li>AI automation</li>
+          <li>Practical AI projects</li>
+          <li>CS fundamentals</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Advanced LangGraph</li>
+          <li>Agent evaluation and observability</li>
+          <li>APIs and backend</li>
+          <li>Databases</li>
+          <li>Machine Learning</li>
+          <li>Data Science</li>
+          <li>Data visualization</li>
+          <li>Deployment</li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+## Projects
+
+I'm building my foundations first. Projects will appear here as they are completed.
+
