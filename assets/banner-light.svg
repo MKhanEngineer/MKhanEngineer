@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="banner-title-light banner-desc-light">
+  <title id="banner-title-light">Muhammad Khan — Agentic AI Engineering &amp; Python Portfolio</title>
+  <desc id="banner-desc-light">Modern editorial banner in Warm Ivory and Deep Teal featuring Muhammad Khan, Computer Science student focused on AI Engineering, AI Agents, AI Automation, Python, and Data Science, paired with an animated agent-tool-data workflow diagram.</desc>
+
+  <style>
+    .flow-line {
+      stroke-dasharray: 8 6;
+      animation: flowDash 18s linear infinite;
+    }
+    .pulse-ring {
+      transform-origin: 960px 150px;
+      animation: pulseRing 3.6s ease-in-out infinite;
+    }
+    .node-glow {
+      animation: nodeGlow 3.6s ease-in-out infinite;
+    }
+    @keyframes flowDash {
+      to { stroke-dashoffset: -140; }
+    }
+    @keyframes pulseRing {
+      0%, 100% { transform: scale(1); opacity: 0.45; }
+      50% { transform: scale(1.12); opacity: 0.15; }
+    }
+    @keyframes nodeGlow {
+      0%, 100% { opacity: 0.85; }
+      50% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .flow-line, .pulse-ring, .node-glow { animation: none; }
+    }
+  </style>
+
+  <!-- Outer Warm Ivory Canvas -->
+  <rect width="1200" height="300" rx="20" fill="#F5F1E8"/>
+
+  <!-- Subtle Architectural Grid -->
+  <g stroke="#C5C9CC" stroke-width="1" opacity="0.32">
+    <line x1="760" y1="24" x2="760" y2="276"/>
+    <line x1="880" y1="24" x2="880" y2="276"/>
+    <line x1="1000" y1="24" x2="1000" y2="276"/>
+    <line x1="1120" y1="24" x2="1120" y2="276"/>
+    <line x1="720" y1="90" x2="1176" y2="90"/>
+    <line x1="720" y1="150" x2="1176" y2="150"/>
+    <line x1="720" y1="210" x2="1176" y2="210"/>
+  </g>
+
+  <!-- Editorial Inner Frame -->
+  <rect x="18" y="18" width="1164" height="264" rx="14" fill="none" stroke="#C5C9CC" stroke-width="1.5"/>
+
+  <!-- Left Editorial Accent Bar -->
+  <rect x="52" y="56" width="5" height="188" rx="2.5" fill="#123F43"/>
+  <rect x="52" y="56" width="5" height="44" rx="2.5" fill="#C49A50"/>
+
+  <!-- Eyebrow Label -->
+  <circle cx="86" cy="70" r="4.5" fill="#C49A50"/>
+  <text x="100" y="75" fill="#315CCB" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="600" letter-spacing="2.2">PORTFOLIO · COMPUTER SCIENCE STUDENT</text>
+
+  <!-- Main Heading -->
+  <text x="82" y="138" fill="#123F43" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-1.2">Muhammad Khan</text>
+
+  <!-- Primary Role Line -->
+  <text x="84" y="182" fill="#123F43" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" opacity="0.88">Agentic AI Engineering  ·  AI Automation</text>
+
+  <!-- Secondary Focus Pill / Line -->
+  <rect x="84" y="206" width="112" height="28" rx="6" fill="#123F43"/>
+  <text x="140" y="225" text-anchor="middle" fill="#F5F1E8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="600">Python</text>
+
+  <rect x="206" y="206" width="142" height="28" rx="6" fill="none" stroke="#315CCB" stroke-width="1.5"/>
+  <text x="277" y="225" text-anchor="middle" fill="#315CCB" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="600">AI Agents</text>
+
+  <rect x="358" y="206" width="154" height="28" rx="6" fill="none" stroke="#C49A50" stroke-width="1.5"/>
+  <text x="435" y="225" text-anchor="middle" fill="#123F43" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="600">Data Science</text>
+
+  <!-- Right Side: Editorial Agent Architecture Diagram -->
+  <g>
+    <!-- Connector Paths -->
+    <path d="M820 96 C885 96, 895 150, 960 150" fill="none" stroke="#315CCB" stroke-width="2" opacity="0.45"/>
+    <path d="M820 96 C885 96, 895 150, 960 150" fill="none" stroke="#315CCB" stroke-width="2" class="flow-line"/>
+
+    <path d="M960 150 C1025 150, 1035 96, 1100 96" fill="none" stroke="#123F43" stroke-width="2" opacity="0.4"/>
+    <path d="M960 150 C1025 150, 1035 96, 1100 96" fill="none" stroke="#C49A50" stroke-width="2" class="flow-line"/>
+
+    <path d="M960 150 C1025 150, 1035 204, 1100 204" fill="none" stroke="#123F43" stroke-width="2" opacity="0.4"/>
+    <path d="M960 150 C1025 150, 1035 204, 1100 204" fill="none" stroke="#315CCB" stroke-width="2" class="flow-line"/>
+
+    <!-- Input Node -->
+    <circle cx="820" cy="96" r="24" fill="#F5F1E8" stroke="#315CCB" stroke-width="2.5"/>
+    <circle cx="820" cy="96" r="7" fill="#315CCB"/>
+    <text x="820" y="138" text-anchor="middle" fill="#123F43" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1">CONTEXT</text>
+
+    <!-- Central Agent Node -->
+    <circle cx="960" cy="150" r="46" fill="none" stroke="#C49A50" stroke-width="1.5" class="pulse-ring"/>
+    <circle cx="960" cy="150" r="36" fill="#123F43" class="node-glow"/>
+    <circle cx="960" cy="150" r="14" fill="#F5F1E8"/>
+    <circle cx="960" cy="150" r="5" fill="#C49A50"/>
+    <text x="960" y="206" text-anchor="middle" fill="#123F43" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.4">AGENT</text>
+
+    <!-- Tools Node -->
+    <circle cx="1100" cy="96" r="24" fill="#F5F1E8" stroke="#C49A50" stroke-width="2.5"/>
+    <rect x="1093" y="89" width="14" height="14" rx="3" fill="#C49A50"/>
+    <text x="1100" y="138" text-anchor="middle" fill="#123F43" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1">TOOLS</text>
+
+    <!-- Data Node -->
+    <circle cx="1100" cy="204" r="24" fill="#F5F1E8" stroke="#123F43" stroke-width="2.5"/>
+    <circle cx="1100" cy="204" r="7" fill="#123F43"/>
+    <text x="1100" y="246" text-anchor="middle" fill="#123F43" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1">DATA</text>
+  </g>
+</svg>

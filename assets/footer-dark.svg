@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="footer-title-dark footer-desc-dark">
+  <title id="footer-title-dark">Profile Footer — Muhammad Khan</title>
+  <desc id="footer-desc-dark">Editorial closing footer in Deep Teal and Warm Ivory reading: Muhammad Khan · MKhanEngineer — Learning by building practical AI systems.</desc>
+
+  <style>
+    .footer-signal {
+      stroke-dasharray: 10 8;
+      animation: signalMove 20s linear infinite;
+    }
+    @keyframes signalMove {
+      to { stroke-dashoffset: -180; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .footer-signal { animation: none; }
+    }
+  </style>
+
+  <rect width="1200" height="120" rx="16" fill="#123F43" stroke="#C5C9CC" stroke-opacity="0.32" stroke-width="1.3"/>
+  <path d="M24 22 H1176" fill="none" stroke="#C49A50" stroke-width="1.5" opacity="0.55" class="footer-signal"/>
+
+  <!-- Emblem -->
+  <rect x="44" y="42" width="38" height="38" rx="9" fill="#F5F1E8"/>
+  <polygon points="63,49 75,61 63,73 51,61" fill="none" stroke="#123F43" stroke-width="2"/>
+  <circle cx="63" cy="61" r="3" fill="#C49A50"/>
+
+  <!-- Text -->
+  <text x="98" y="57" fill="#F5F1E8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">Muhammad Khan  ·  MKhanEngineer</text>
+  <text x="98" y="79" fill="#C5C9CC" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13">Learning by building — one practical AI system at a time.</text>
+
+  <!-- Right Monogram Tag -->
+  <rect x="934" y="45" width="228" height="32" rx="8" fill="none" stroke="#C5C9CC" stroke-opacity="0.35" stroke-width="1.2"/>
+  <circle cx="954" cy="61" r="4" fill="#C49A50"/>
+  <text x="968" y="65" fill="#F5F1E8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="600">github.com/MKhanEngineer</text>
+</svg>

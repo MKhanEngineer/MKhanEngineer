@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="52" viewBox="0 0 880 52" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="typing-title-dark typing-desc-dark">
+  <title id="typing-title-dark">Animated introduction</title>
+  <desc id="typing-desc-dark">Cycles through: Building practical AI agents and automation workflows; Learning Agentic AI Engineering with Python; Exploring Data Science foundations step by step.</desc>
+
+  <style>
+    .line1 { animation: cycle1 12s infinite; }
+    .line2 { animation: cycle2 12s infinite; }
+    .line3 { animation: cycle3 12s infinite; }
+    .cursor { animation: blink 1s step-end infinite; }
+
+    @keyframes cycle1 {
+      0%, 1% { opacity: 0; }
+      3%, 30% { opacity: 1; }
+      33%, 100% { opacity: 0; }
+    }
+    @keyframes cycle2 {
+      0%, 33% { opacity: 0; }
+      36%, 63% { opacity: 1; }
+      66%, 100% { opacity: 0; }
+    }
+    @keyframes cycle3 {
+      0%, 66% { opacity: 0; }
+      69%, 96% { opacity: 1; }
+      99%, 100% { opacity: 0; }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .line1 { animation: none; opacity: 1; }
+      .line2, .line3 { animation: none; opacity: 0; }
+      .cursor { animation: none; opacity: 1; }
+    }
+  </style>
+
+  <rect width="880" height="52" rx="10" fill="#123F43" stroke="#C5C9CC" stroke-opacity="0.32" stroke-width="1.2"/>
+  <rect x="14" y="14" width="4" height="24" rx="2" fill="#C49A50"/>
+
+  <text x="32" y="32" fill="#C49A50" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" font-weight="700">$_</text>
+
+  <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" font-weight="500" fill="#F5F1E8">
+    <text x="64" y="32" class="line1">Building practical AI agents and automation workflows</text>
+    <text x="64" y="32" class="line2">Learning Agentic AI Engineering with Python</text>
+    <text x="64" y="32" class="line3">Exploring Data Science foundations step by step</text>
+  </g>
+
+  <rect x="846" y="17" width="8" height="18" rx="1.5" fill="#C49A50" class="cursor"/>
+</svg>
