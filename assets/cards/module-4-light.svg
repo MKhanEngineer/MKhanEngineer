@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 150" role="img" aria-labelledby="title desc">
+  <title id="title">Module 4: Production &amp; Scale, upcoming</title>
+  <desc id="desc">A light themed module card showing 0 of 14 topics complete.</desc>
+  <rect width="600" height="150" rx="18" fill="#F7F4EC"/>
+  <text x="32" y="42" fill="#174B49" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="600" letter-spacing="1">MODULE 4</text>
+  <text x="568" y="42" text-anchor="end" fill="#65736F" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="600">Upcoming</text>
+  <text x="32" y="83" fill="#174B49" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="600">Production &amp; Scale</text>
+  <text x="32" y="124" fill="#174B49" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400">0/14 topics</text>
+  <rect x="255" y="108" width="313" height="16" rx="8" fill="#D8DFDC"/>
+</svg>

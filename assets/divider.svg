@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" preserveAspectRatio="xMidYMid meet" role="img" aria-hidden="true">
+  <style>
+    .pulse-diamond {
+      transform-origin: 600px 12px;
+      animation: diamondPulse 4s ease-in-out infinite;
+    }
+    @keyframes diamondPulse {
+      0%, 100% { transform: scale(1); opacity: 0.9; }
+      50% { transform: scale(1.18); opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse-diamond { animation: none; }
+    }
+  </style>
+  <line x1="20" y1="12" x2="574" y2="12" stroke="#C5C9CC" stroke-width="1" opacity="0.65"/>
+  <line x1="626" y1="12" x2="1180" y2="12" stroke="#C5C9CC" stroke-width="1" opacity="0.65"/>
+  <circle cx="586" cy="12" r="2.5" fill="#315CCB" opacity="0.85"/>
+  <polygon points="600,5 607,12 600,19 593,12" fill="#C49A50" class="pulse-diamond"/>
+  <circle cx="614" cy="12" r="2.5" fill="#315CCB" opacity="0.85"/>
+</svg>

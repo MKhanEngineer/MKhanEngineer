@@ -1,0 +1,86 @@
+{
+  "updated": "2026-11-21",
+  "modules": [
+    {
+      "id": "module-1",
+      "title": "Module 1 - Foundations: AI Intro, n8n, Python, Prompt Engineering & Claude Code",
+      "short_title": "Foundations",
+      "done": 15,
+      "total": 15,
+      "status": "done",
+      "topics": [
+        { "title": "Introduction to AI & n8n (Low-Code AI Agents)", "status": "done" },
+        { "title": "N8N Fundamentals", "status": "done" },
+        { "title": "Building AI Agent Workflows with n8n", "status": "done" },
+        { "title": "Python Basics I", "status": "done" },
+        { "title": "Python Basics II", "status": "done" },
+        { "title": "Advanced Python I", "status": "done" },
+        { "title": "Advanced Python II", "status": "done" },
+        { "title": "Prompt Engineering", "status": "done" },
+        { "title": "Context Engineering + Spec Driven Development", "status": "done" },
+        { "title": "Claude Code Fundamentals", "status": "done" },
+        { "title": "Claude Code Advanced - Skills, Sub-agents & Plugins", "status": "done" },
+        { "title": "First Agent Build & Module 1 Project", "status": "done" },
+        { "title": "Quiz 1", "status": "done" },
+        { "title": "Quiz 2", "status": "done" },
+        { "title": "Module Project", "status": "done" }
+      ]
+    },
+    {
+      "id": "module-2",
+      "title": "Module 2 - Intelligence Layer: Agent SDKs, Memory, RAG, Design Patterns & Multi-Agent Systems",
+      "short_title": "Intelligence Layer",
+      "done": 27,
+      "total": 27,
+      "status": "done",
+      "topics": [
+        { "title": "OpenAI Agents SDK", "status": "done" },
+        { "title": "Agent cloning and dynamic instructions", "status": "done" },
+        { "title": "Multi-agent orchestration", "status": "done" },
+        { "title": "Short-term memory", "status": "done" },
+        { "title": "Session management across interactions", "status": "done" },
+        { "title": "Google ADK", "status": "done" },
+        { "title": "ADK native MCP tool integration", "status": "done" },
+        { "title": "Multi-agent orchestration with ADK", "status": "done" },
+        { "title": "Short-term memory (ADK)", "status": "done" },
+        { "title": "Managing concurrent sessions", "status": "done" },
+        { "title": "LangChain v1 + LangGraph", "status": "done" },
+        { "title": "Middleware system", "status": "done" },
+        { "title": "LangGraph", "status": "done" },
+        { "title": "Short-term memory (LangGraph)", "status": "done" },
+        { "title": "Session management (LangGraph)", "status": "done" },
+        { "title": "RAG - Retrieval Augmented Generation", "status": "done" },
+        { "title": "Retrieval Strategies & RAG Types", "status": "done" },
+        { "title": "Production RAG", "status": "done" },
+        { "title": "Agentic Design Patterns + Multi-Agent Systems", "status": "done" },
+        { "title": "Orchestration Patterns", "status": "done" },
+        { "title": "Multi-Agent Systems Implementation", "status": "done" },
+        { "title": "Practical Project", "status": "done" },
+        { "title": "Long-Term Memory: mem0", "status": "done" },
+        { "title": "Long-Term Memory: LangMem", "status": "done" },
+        { "title": "Memory categories", "status": "done" },
+        { "title": "Module 2 Assessment - Quiz 3", "status": "done" },
+        { "title": "Mid-Term Project: Knowledge-grounded agent", "status": "done" }
+      ]
+    },
+    {
+      "id": "module-3",
+      "title": "Module 3 - Collaboration Layer: FastAPI, Databases, Protocols, MCP, A2A, Evaluation & Autonomous Agents",
+      "short_title": "Collaboration Layer",
+      "done": 0,
+      "total": 16,
+      "status": "upcoming",
+      "topics": []
+    },
+    {
+      "id": "module-4",
+      "title": "Module 4 - Production & Scale: Docker, Dapr, DACA, Ethics & Capstone",
+      "short_title": "Production & Scale",
+      "done": 0,
+      "total": 14,
+      "status": "upcoming",
+      "topics": []
+    }
+  ],
+  "projects": []
+}

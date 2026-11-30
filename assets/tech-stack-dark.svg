@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="224" viewBox="0 0 1200 224" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="stack-title-dark stack-desc-dark">
+  <title id="stack-title-dark">Technology Stack</title>
+  <desc id="stack-desc-dark">Eight-card editorial grid in dark mode showing tools used in Muhammad Khan's repositories: Python, OpenAI Agents SDK, Google ADK, Gemini, OpenRouter, Git and GitHub, VS Code, and Shell CLI.</desc>
+
+  <!-- Row 1 -->
+  <!-- 1. Python -->
+  <g transform="translate(0, 0)">
+    <rect x="4" y="4" width="284" height="96" rx="12" fill="#123F43" stroke="#C5C9CC" stroke-opacity="0.32" stroke-width="1.3"/>
+    <rect x="20" y="24" width="44" height="44" rx="10" fill="#F5F1E8"/>
+    <path d="M35 39c0-3 2.5-5 7-5s7 2 7 5v5H39v2h10c2.5 0 4 1.8 4 4.5s-1.5 5-4 5h-3v-3.5c0-2-1.5-3.5-3.5-3.5H39c-2 0-4-1.5-4-4V39z" fill="#123F43"/>
+    <circle cx="40" cy="37.5" r="1.5" fill="#C49A50"/>
+    <text x="78" y="39" fill="#C49A50" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.2">LANGUAGE</text>
+    <text x="78" y="64" fill="#F5F1E8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700">Python</text>
+    <text x="78" y="83" fill="#C5C9CC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">CLI tools &amp; agent backends</text>
+  </g>
+
+  <!-- 2. OpenAI Agents SDK -->
+  <g transform="translate(300, 0)">
+    <rect x="4" y="4" width="284" height="96" rx="12" fill="#123F43" stroke="#C5C9CC" stroke-opacity="0.32" stroke-width="1.3"/>
+    <rect x="20" y="24" width="44" height="44" rx="10" fill="#315CCB"/>
+    <circle cx="42" cy="46" r="10" fill="none" stroke="#F5F1E8" stroke-width="2"/>
+    <circle cx="42" cy="46" r="3.5" fill="#C49A50"/>
+    <line x1="42" y1="31" x2="42" y2="36" stroke="#F5F1E8" stroke-width="2" stroke-linecap="round"/>
+    <line x1="42" y1="56" x2="42" y2="61" stroke="#F5F1E8" stroke-width="2" stroke-linecap="round"/>
+    <text x="78" y="39" fill="#C49A50" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.2">FRAMEWORK</text>
+    <text x="78" y="64" fill="#F5F1E8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">OpenAI Agents SDK</text>
+    <text x="78" y="83" fill="#C5C9CC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">Structured tool-use agents</text>
+  </g>
+
+  <!-- 3. Google ADK -->
+  <g transform="translate(600, 0)">
+    <rect x="4" y="4" width="284" height="96" rx="12" fill="#123F43" stroke="#C5C9CC" stroke-opacity="0.32" stroke-width="1.3"/>
+    <rect x="20" y="24" width="44" height="44" rx="10" fill="#F5F1E8"/>
+    <circle cx="35" cy="40" r="3.5" fill="#C49A50"/>
+    <circle cx="49" cy="40" r="3.5" fill="#123F43"/>
+    <circle cx="42" cy="53" r="3.5" fill="#315CCB"/>
+    <path d="M35 40L49 40L42 53Z" fill="none" stroke="#123F43" stroke-width="1.6"/>
+    <text x="78" y="39" fill="#C49A50" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.2">FRAMEWORK</text>
+    <text x="78" y="64" fill="#F5F1E8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700">Google ADK</text>
+    <text x="78" y="83" fill="#C5C9CC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">Multi-agent orchestration</text>
+  </g>
+
+  <!-- 4. Gemini -->
+  <g transform="translate(900, 0)">
+    <rect x="4" y="4" width="284" height="96" rx="12" fill="#123F43" stroke="#C5C9CC" stroke-opacity="0.32" stroke-width="1.3"/>
+    <rect x="20" y="24" width="44" height="44" rx="10" fill="#C49A50"/>
+    <path d="M42 33 Q43 45 55 46 Q43 47 42 59 Q41 47 29 46 Q41 45 42 33 Z" fill="#123F43"/>
+    <text x="78" y="39" fill="#C49A50" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.2">MODEL</text>
+    <text x="78" y="64" fill="#F5F1E8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700">Gemini</text>
+    <text x="78" y="83" fill="#C5C9CC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">Reasoning &amp; multimodal tasks</text>
+  </g>
+
+  <!-- Row 2 -->
+  <!-- 5. OpenRouter -->
+  <g transform="translate(0, 114)">
+    <rect x="4" y="4" width="284" height="96" rx="12" fill="#123F43" stroke="#C5C9CC" stroke-opacity="0.32" stroke-width="1.3"/>
+    <rect x="20" y="24" width="44" height="44" rx="10" fill="#F5F1E8"/>
+    <path d="M32 46h10l6-7m-6 7l6 7" fill="none" stroke="#123F43" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="50" cy="39" r="2.5" fill="#C49A50"/>
+    <circle cx="50" cy="53" r="2.5" fill="#315CCB"/>
+    <text x="78" y="39" fill="#C49A50" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.2">MODEL ACCESS</text>
+    <text x="78" y="64" fill="#F5F1E8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700">OpenRouter</text>
+    <text x="78" y="83" fill="#C5C9CC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">Unified LLM API routing</text>
+  </g>
+
+  <!-- 6. Git & GitHub -->
+  <g transform="translate(300, 114)">
+    <rect x="4" y="4" width="284" height="96" rx="12" fill="#123F43" stroke="#C5C9CC" stroke-opacity="0.32" stroke-width="1.3"/>
+    <rect x="20" y="24" width="44" height="44" rx="10" fill="#F5F1E8"/>
+    <circle cx="36" cy="38" r="3" fill="#123F43"/>
+    <circle cx="36" cy="54" r="3" fill="#123F43"/>
+    <circle cx="49" cy="46" r="3" fill="#C49A50"/>
+    <path d="M36 41v10M36 41c0 4 13 2 13 5" fill="none" stroke="#123F43" stroke-width="2"/>
+    <text x="78" y="39" fill="#C49A50" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.2">WORKFLOW</text>
+    <text x="78" y="64" fill="#F5F1E8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700">Git &amp; GitHub</text>
+    <text x="78" y="83" fill="#C5C9CC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">Version control &amp; collaboration</text>
+  </g>
+
+  <!-- 7. VS Code -->
+  <g transform="translate(600, 114)">
+    <rect x="4" y="4" width="284" height="96" rx="12" fill="#123F43" stroke="#C5C9CC" stroke-opacity="0.32" stroke-width="1.3"/>
+    <rect x="20" y="24" width="44" height="44" rx="10" fill="#315CCB"/>
+    <path d="M36 39l-6 7 6 7M48 39l6 7-6 7M44 37l-4 18" fill="none" stroke="#F5F1E8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="78" y="39" fill="#C49A50" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.2">EDITOR</text>
+    <text x="78" y="64" fill="#F5F1E8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700">VS Code</text>
+    <text x="78" y="83" fill="#C5C9CC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">Primary development workspace</text>
+  </g>
+
+  <!-- 8. Shell / CLI -->
+  <g transform="translate(900, 114)">
+    <rect x="4" y="4" width="284" height="96" rx="12" fill="#123F43" stroke="#C5C9CC" stroke-opacity="0.32" stroke-width="1.3"/>
+    <rect x="20" y="24" width="44" height="44" rx="10" fill="#F5F1E8"/>
+    <path d="M32 40l6 6-6 6M42 52h10" fill="none" stroke="#123F43" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="78" y="39" fill="#C49A50" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.2">AUTOMATION</text>
+    <text x="78" y="64" fill="#F5F1E8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700">Shell &amp; CLI</text>
+    <text x="78" y="83" fill="#C5C9CC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">Scripting &amp; pipeline execution</text>
+  </g>
+</svg>
